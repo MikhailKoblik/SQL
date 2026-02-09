@@ -2,6 +2,7 @@
 
 **Tools & Techniques**
 * Joins, CTEs, Windows Functions, Aggregate Functions, Creating Views, Converting Data Types
+
 **Key Insights**
 * In Germany, the case fatality rate among confirmed COVID-19 cases was initially high and volatile, before stabilizing between roughly 1-5%. By early 2022, it declined to below 1%.
 * Approximately 45% of Germany’s population has been infected with COVID-19 at least once since the beginning of the pandemic.
