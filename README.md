@@ -1,5 +1,6 @@
 **COVID-19 Data Exploration in SQL**
 * Exploratory SQL analysis of global COVID-19 data, examining infection, mortality, vaccination, and healthcare capacity trends across countries and continents.
+
 **Tools & Techniques**
 * Joins, CTEs, Windows Functions, Aggregate Functions, Creating Views, Converting Data Types
 
